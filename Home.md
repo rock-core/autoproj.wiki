@@ -1,10 +1,10 @@
 Welcome to the autoproj wiki. This is a place to discuss and document ongoing development activities. 
 
-Autoproj Version Pinning
----
+#Autoproj Version Pinning
+
 The autoproj version pinning is an upcomming feature, which is used to solve a number of issues related to handling the versions of the managed repositories. 
 
-#Planned Subcommands
+##Planned Subcommands
 
 The following subcommands are planned:
 
@@ -16,7 +16,6 @@ The following subcommands are planned:
 - autoproj log: displays the log
 - autoproj reset: resets the install to a known state from the log
 
-Ressource
---- 
+#Ressource
 - http://rock.opendfki.de/wiki/WikiStart/OngoingWork/RockFlavorsOrReleases/How - Option 1: Snapshotting
 - https://github.com/rock-core/autoproj/pull/28 - Pull request
