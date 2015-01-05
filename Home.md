@@ -6,5 +6,5 @@ The autoproj version pinning is an upcomming feature, which is used to solve a n
 
 Ressource
 --- 
- - http://rock.opendfki.de/wiki/WikiStart/OngoingWork/RockFlavorsOrReleases/How - Option 1: Snapshotting
- - https://github.com/rock-core/autoproj/pull/28 - Pull request
+- http://rock.opendfki.de/wiki/WikiStart/OngoingWork/RockFlavorsOrReleases/How - Option 1: Snapshotting
+- https://github.com/rock-core/autoproj/pull/28 - Pull request
